@@ -51,15 +51,24 @@ body {
   gap: 1rem;
 }
 
+img {
+  width: 100%;
+  height: auto;
+}
+
 @media (min-width: 768px) {
   .container {
-    flex-direction: row;
+  gap: 1rem;
+  max-width: 700px;
+  border-radius: 1rem;
+  margin: 7rem auto;
   }
-
-  img {
+  .container img {
     display: block;
-    width: 100%;
+    width: auto;
     height: auto;
+    border-radius: 1rem;
+    margin: 2rem 2rem 0 2rem;
   } 
 }
 
@@ -72,7 +81,7 @@ body {
     padding: 2rem;
     margin: 0 2rem;
     background-color: var(--color-rose-50);
-    border-radius: 0.5rem;
+    border-radius: 1rem;
 }
 
 .preparation-time ul li::marker {
